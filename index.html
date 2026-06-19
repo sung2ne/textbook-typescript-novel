@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TypeScript 퀴즈</title>
+    <style>
+      body {
+        font-family: sans-serif;
+        max-width: 600px;
+        margin: 40px auto;
+        padding: 0 20px;
+      }
+      #quiz-container { display: block; }
+      #result-container { display: none; }
+      .choice-btn {
+        display: block;
+        width: 100%;
+        padding: 10px 16px;
+        margin: 8px 0;
+        font-size: 1rem;
+        cursor: pointer;
+        border: 2px solid #ccc;
+        border-radius: 6px;
+        background: white;
+        text-align: left;
+      }
+      .choice-btn.correct { border-color: #22c55e; background: #dcfce7; }
+      .choice-btn.wrong   { border-color: #ef4444; background: #fee2e2; }
+      .choice-btn:disabled { cursor: default; }
+      #next-btn {
+        margin-top: 16px;
+        padding: 10px 24px;
+        font-size: 1rem;
+        cursor: pointer;
+        display: none;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="quiz-container">
+      <p id="progress">1 / 5</p>
+      <h2 id="question-text">질문 텍스트</h2>
+      <div id="choices"></div>
+      <button id="next-btn">다음 문제</button>
+    </div>
+
+    <div id="result-container">
+      <h2>결과</h2>
+      <p id="score-text"></p>
+      <p id="grade-text"></p>
+      <button id="restart-btn">다시 시작</button>
+    </div>
+
+    <script type="module" src="./dist/app.js"></script>
+  </body>
+</html>
